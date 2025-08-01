@@ -1,0 +1,22 @@
+{
+    
+     "nama":"Yessa Khohar Qoiry",
+     "tempat_lahir":"Bandung",
+     "tanggal_lahir":"2009-04-26",
+     "alamat":{
+        "jalan":"Terusan Gajah Mekar",
+        "desa":"Gajah Mekar",
+        "kecamatan":"Kutawaringin"
+     },
+     "hobi":[
+        "Menggambar"
+     ],
+     "kontak":{
+        "email":"yessaqoirymarhas@gmail.com",
+        "whatsapp":"0895333700899",
+        "github":"yesqo",
+        "instagram":"@qoiryyessa"
+
+     }
+    
+}
