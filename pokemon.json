@@ -1,0 +1,18 @@
+{
+    "nama":"Solgaleo",
+    "nomor_pokedex" :"791",
+    "tipe" : [
+        "Psychic",
+        "Logam"
+    ],
+    "kelemahan": [
+        "Api",
+        "Tanah",
+        "Hantu",
+        "Kegelapan"
+    ],
+    "tinggi":"3.4 m",
+    "berat":"230 kg",
+    "kemampuan":"Lindungan Logam",
+    "kategori":"Pokemon matari"
+}
